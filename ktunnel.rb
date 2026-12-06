@@ -5,21 +5,21 @@
 class Ktunnel < Formula
   desc "Network tunneling tool for kubernetes."
   homepage "https://github.com/omrikiei/ktunnel"
-  version "2.5.0"
+  version "2.6.0"
   license "GPL-3.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/omrikiei/ktunnel/releases/download/v2.5.0/ktunnel_2.5.0_Darwin_x86_64.tar.gz"
-      sha256 "58bb2ed906bc455e3fefb44fe053d666eaceae11d1f825604f6869c6c20f8a15"
+      url "https://github.com/omrikiei/ktunnel/releases/download/v2.6.0/ktunnel_2.6.0_Darwin_x86_64.tar.gz"
+      sha256 "7a8f0964cdca55480428bd6ea259beb11e5dfe88450c54f1e7ec0cfb115daafd"
 
       define_method(:install) do
         bin.install "ktunnel"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/omrikiei/ktunnel/releases/download/v2.5.0/ktunnel_2.5.0_Darwin_arm64.tar.gz"
-      sha256 "b53403297af2cfb24447ce01675c8510356d7963e37447d71798e819c01b5cc9"
+      url "https://github.com/omrikiei/ktunnel/releases/download/v2.6.0/ktunnel_2.6.0_Darwin_arm64.tar.gz"
+      sha256 "1eeed4224b4cf7b3da8ea360e28d287461318c74175ad3885ba5402c84f9f201"
 
       define_method(:install) do
         bin.install "ktunnel"
@@ -29,15 +29,15 @@ class Ktunnel < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/omrikiei/ktunnel/releases/download/v2.5.0/ktunnel_2.5.0_Linux_x86_64.tar.gz"
-      sha256 "c5a591aea62930fadd416b35ce5318a1870f2554459b4ea12abb49e1f9a52422"
+      url "https://github.com/omrikiei/ktunnel/releases/download/v2.6.0/ktunnel_2.6.0_Linux_x86_64.tar.gz"
+      sha256 "a31634709278be86706d207f4f1367c7a25bb10c6c68342d94e11cece401b710"
       define_method(:install) do
         bin.install "ktunnel"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/omrikiei/ktunnel/releases/download/v2.5.0/ktunnel_2.5.0_Linux_arm64.tar.gz"
-      sha256 "1bc22f3d851a74513f5f4a8cef9146de0c0ef5f5c7297f47d9493117ef17ae44"
+      url "https://github.com/omrikiei/ktunnel/releases/download/v2.6.0/ktunnel_2.6.0_Linux_arm64.tar.gz"
+      sha256 "597ec6c643f5111ee176c94acbd507d98319391fb7fd23ce3865cca1438e94a3"
       define_method(:install) do
         bin.install "ktunnel"
       end
